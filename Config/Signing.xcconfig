@@ -1,0 +1,7 @@
+// Default signing configuration safe for version control.
+// Personal Apple Team IDs and custom bundle IDs belong in Config/Local.xcconfig (gitignored).
+
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.phase10scorer
+
+#include? "Local.xcconfig"

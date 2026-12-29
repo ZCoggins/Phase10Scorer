@@ -1,0 +1,5 @@
+// Copy this file to Config/Local.xcconfig (gitignored) and fill in your own values.
+// Xcode will automatically pick it up via Config/Signing.xcconfig.
+
+DEVELOPMENT_TEAM = YOUR_APPLE_TEAM_ID
+PRODUCT_BUNDLE_IDENTIFIER = com.yourname.phase10scorer
